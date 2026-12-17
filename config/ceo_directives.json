@@ -1,6 +1,6 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-16T11:01:37Z",
+  "updated_utc": "2026-12-17T11:01:37Z",
   "channel": "Roughly Smart",
   "confidence": 0.5,
   "confidence_reason": "very small sample (<3 videos)",
@@ -11,23 +11,23 @@
   "banned_topics": [],
   "winner_hooks": [],
   "avoid_lessons": [],
-  "radar_hint": "Banned and Controversial Foods",
+  "radar_hint": "I Was So Nervous to do this...",
   "radar_opportunity": {
     "niche_label": "Long-Form Smart Animated Explainers",
-    "recommended_angle": "Banned and Controversial Foods",
+    "recommended_angle": "I Was So Nervous to do this...",
     "top_outliers": [
       {
-        "title": "Banned and Controversial Foods",
-        "views": 10453491,
-        "views_per_hour": 436.7,
-        "outlier_multiplier": 156.04,
-        "source_handle": "@SamONellaAcademy"
+        "title": "I Was So Nervous to do this...",
+        "views": 25506281,
+        "views_per_hour": 50971.8,
+        "outlier_multiplier": 40.98,
+        "source_handle": "UCTf4yfhWYZWh2ZdOxFt42zQ"
       },
       {
-        "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
-        "views": 9556523,
-        "views_per_hour": 552.2,
-        "outlier_multiplier": 142.65,
+        "title": "Banned and Controversial Foods",
+        "views": 10457114,
+        "views_per_hour": 436.4,
+        "outlier_multiplier": 16.8,
         "source_handle": "@SamONellaAcademy"
       }
     ],
