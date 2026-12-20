@@ -1,6 +1,6 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-19T11:01:50Z",
+  "updated_utc": "2026-12-20T11:01:48Z",
   "channel": "Roughly Smart",
   "confidence": 0.5,
   "confidence_reason": "very small sample (<3 videos)",
@@ -18,16 +18,16 @@
     "top_outliers": [
       {
         "title": "I Was So Nervous to do this...",
-        "views": 27454190,
-        "views_per_hour": 50062.3,
-        "outlier_multiplier": 47.79,
+        "views": 28225887,
+        "views_per_hour": 49311.5,
+        "outlier_multiplier": 47.53,
         "source_handle": "UCTf4yfhWYZWh2ZdOxFt42zQ"
       },
       {
         "title": "Banned and Controversial Foods",
-        "views": 10463264,
-        "views_per_hour": 435.8,
-        "outlier_multiplier": 18.22,
+        "views": 10465864,
+        "views_per_hour": 435.5,
+        "outlier_multiplier": 17.63,
         "source_handle": "@SamONellaAcademy"
       }
     ],
