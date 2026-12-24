@@ -1,6 +1,6 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-23T11:01:12Z",
+  "updated_utc": "2026-12-24T11:01:10Z",
   "channel": "Roughly Smart",
   "confidence": 0.5,
   "confidence_reason": "very small sample (<3 videos)",
@@ -11,24 +11,24 @@
   "banned_topics": [],
   "winner_hooks": [],
   "avoid_lessons": [],
-  "radar_hint": "I Was So Nervous to do this...",
+  "radar_hint": "Banned and Controversial Foods",
   "radar_opportunity": {
     "niche_label": "Long-Form Smart Animated Explainers",
-    "recommended_angle": "I Was So Nervous to do this...",
+    "recommended_angle": "Banned and Controversial Foods",
     "top_outliers": [
       {
-        "title": "I Was So Nervous to do this...",
-        "views": 31808565,
-        "views_per_hour": 49369.2,
-        "outlier_multiplier": 45.29,
-        "source_handle": "UCTf4yfhWYZWh2ZdOxFt42zQ"
+        "title": "Banned and Controversial Foods",
+        "views": 10474663,
+        "views_per_hour": 434.1,
+        "outlier_multiplier": 62.98,
+        "source_handle": "@SamONellaAcademy"
       },
       {
-        "title": "Banned and Controversial Foods",
-        "views": 10472415,
-        "views_per_hour": 434.4,
-        "outlier_multiplier": 14.91,
-        "source_handle": "@SamONellaAcademy"
+        "title": "Why Did Soda Cans Need Two Holes?",
+        "views": 9823007,
+        "views_per_hour": 74416.7,
+        "outlier_multiplier": 59.06,
+        "source_handle": "UCswIv1cCxMN936yJiedymWw"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
