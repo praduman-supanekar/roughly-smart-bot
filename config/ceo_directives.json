@@ -1,6 +1,6 @@
 {
   "schema_version": "6.1.0-antislop-bridge",
-  "updated_utc": "2026-12-24T11:01:10Z",
+  "updated_utc": "2026-12-25T11:01:16Z",
   "channel": "Roughly Smart",
   "confidence": 0.5,
   "confidence_reason": "very small sample (<3 videos)",
@@ -18,17 +18,17 @@
     "top_outliers": [
       {
         "title": "Banned and Controversial Foods",
-        "views": 10474663,
-        "views_per_hour": 434.1,
-        "outlier_multiplier": 62.98,
+        "views": 10477317,
+        "views_per_hour": 433.8,
+        "outlier_multiplier": 15.15,
         "source_handle": "@SamONellaAcademy"
       },
       {
-        "title": "Why Did Soda Cans Need Two Holes?",
-        "views": 9823007,
-        "views_per_hour": 74416.7,
-        "outlier_multiplier": 59.06,
-        "source_handle": "UCswIv1cCxMN936yJiedymWw"
+        "title": "Pliny Explains it All: The Historia Naturalis Abridged (Books I-II)",
+        "views": 9578215,
+        "views_per_hour": 546.6,
+        "outlier_multiplier": 13.85,
+        "source_handle": "@SamONellaAcademy"
       }
     ],
     "originality_rule": "NEVER copy competitor script or visuals — create a 100% original angle inspired by this niche demand."
